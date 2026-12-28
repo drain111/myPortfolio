@@ -1,7 +1,7 @@
 const enProjects = {
     CD: {
         shortname: "Clon Digital",
-        icon: "/img/CD.jpg",
+        icon: "../img/CD.jpg",
         title: "Clon Digital",
         description: [
             "Clon Digital is a SaaS platform I developed during my time at Dypsela. The platform let users upload 3D models that were automatically optimized to under 100k triangles and 1K textures, so they could be viewed on low-end devices and in virtual reality. The platform worked on mobile (Android and iOS), VR, and PCs",
@@ -10,9 +10,9 @@ const enProjects = {
             "Links: the first one goes to the platform's main page, and the second to a sample room where you can try out the experience."
         ],
         photos: [
-            { label: "Clon Digital, user page", first: true, type: "img", url: "/img/clon1.png" },
-            { label: "Before entering a room", type: "img", url: "/img/clon2.png" },
-            { label: "A sample room", type: "img", url: "/img/clon3.png" }
+            { label: "Clon Digital, user page", first: true, type: "img", url: "../img/clon1.png" },
+            { label: "Before entering a room", type: "img", url: "../img/clon2.png" },
+            { label: "A sample room", type: "img", url: "../img/clon3.png" }
         ],
         links: [
             { label: "clondigital.com", url: "https://www.clondigital.com" },
@@ -21,7 +21,7 @@ const enProjects = {
     },
     AirT: {
         shortname: "AirT",
-        icon: "/img/Airt.jpg",
+        icon: "../img/Airt.jpg",
         title: "AirT",
         description: [
             "This project was built over 3 months under a European grant at the public University of Valencia. It consisted of software to give commands to an automated drone. ",
@@ -36,7 +36,7 @@ const enProjects = {
     },
     BCE: {
         shortname: "Bank of Spain",
-        icon: "/img/banco.jpg",
+        icon: "../img/banco.jpg",
         title: "Bank of Spain",
         description: [
             "This project was built in one month for the Bank of Spain.",
@@ -44,9 +44,9 @@ const enProjects = {
             "This project was built using React.js."
         ],
         photos: [
-            { label: "The opening screen with the instructions", first: true, type: "img", url: "/img/bce1.png" },
-            { label: "One of the views containing a 3D object", type: "img", url: "/img/bce2.png" },
-            { label: "Another example view", type: "img", url: "/img/bce3.png" }
+            { label: "The opening screen with the instructions", first: true, type: "img", url: "../img/bce1.png" },
+            { label: "One of the views containing a 3D object", type: "img", url: "../img/bce2.png" },
+            { label: "Another example view", type: "img", url: "../img/bce3.png" }
         ],
         links: [
             { label: "Project website", url: "https://www.clondigital.com/internal/bce" }
@@ -54,7 +54,7 @@ const enProjects = {
     },
     Margon: {
         shortname: "Margon",
-        icon: "/img/margon.png",
+        icon: "../img/margon.png",
         title: "Dra. Margon y el viaje del agua",
         description: [
             "In this Dypsela project I worked on fixing audio desync on low-power devices, general optimizations, and making the app multilingual instead of having a separate app for each language.",
@@ -62,9 +62,9 @@ const enProjects = {
             "The secret code to access it is GLOBAL."
         ],
         photos: [
-            { label: "The app's main menu", first: true, type: "img", url: "/img/margon1.jpg" },
-            { label: "Once you scan the page, tap the green play button", type: "img", url: "/img/margon2.jpg" },
-            { label: "Example scene", type: "img", url: "/img/margon3.jpg" }
+            { label: "The app's main menu", first: true, type: "img", url: "../img/margon1.jpg" },
+            { label: "Once you scan the page, tap the green play button", type: "img", url: "../img/margon2.jpg" },
+            { label: "Example scene", type: "img", url: "../img/margon3.jpg" }
         ],
         links: [
             { label: "App link", url: "https://www.dropbox.com/scl/fi/e2vf3rlhc8hrou16tyu0k/Doctora-Margon.apk?rlkey=o6hxd4tre1qnwmtjrgvj8rwma&st=3815ftj6&dl=0" },
@@ -73,7 +73,7 @@ const enProjects = {
     },
     PRL: {
         shortname: "PRL",
-        icon: "/img/PRL.png",
+        icon: "../img/PRL.png",
         title: "PRL (Occupational Risk Prevention)",
         description: [
             "In this Dypsela project I worked on programming a virtual reality app for Android phones using Unity.",
@@ -84,13 +84,13 @@ const enProjects = {
             { label: "First scene, where you had to cut an asbestos pipe, behind the asbestos cleanup truck", first: true, type: "img", url: "https://static.tumblr.com/upjk3mf/6VGqkym9c/foto2.png" },
             { label: "Second scenario, indoors, where you had to replace a pipe-cleaning pump.", type: "img", url: "https://static.tumblr.com/upjk3mf/V5Fqkym8q/foto6.png" },
             { label: "Second scenario, outdoors", type: "img", url: "https://static.tumblr.com/upjk3mf/ol6qkym89/foto5.png" },
-            { label: "Quest port of the app, showing the worker registration interface", type: "img", url: "/img/PRL4.png" }
+            { label: "Quest port of the app, showing the worker registration interface", type: "img", url: "../img/PRL4.png" }
         ],
         links: []
     },
     ULL: {
         shortname: "UlldeBou",
-        icon: "/img/Ull.png",
+        icon: "../img/Ull.png",
         title: "Ull de Bou",
         description: [
             "Reusing the movement system from the PRL app, we built a guided tour with a 3D model of the Ull de Bou water treatment plant.",
@@ -105,7 +105,7 @@ const enProjects = {
     },
     Hospital: {
         shortname: "Hospital",
-        icon: "/img/hospital.png",
+        icon: "../img/hospital.png",
         title: "Hospital",
         description: [
             "An app built in Godot for a hospital, where a 3D model from Unreal Metahuman, attached to the Quest controllers, is overlaid on a training device for doctors used to practice inserting tubes through the mouth."
@@ -117,7 +117,7 @@ const enProjects = {
     },
     Bomberos: {
         shortname: "Firefighters",
-        icon: "/img/firefighter.png",
+        icon: "../img/firefighter.png",
         title: "Firefighters",
         description: [
             "This was a demo built in a couple of days for a fire department.",
@@ -131,7 +131,7 @@ const enProjects = {
     },
     TFG: {
         shortname: "TFG",
-        icon: "/img/tfg.png",
+        icon: "../img/tfg.png",
         title: "Bachelor's Thesis (TFG)",
         description: [
             "My Bachelor's thesis was a video game built in Unity that used machine learning, called Rufidio's Adventure.",
@@ -152,7 +152,7 @@ const enProjects = {
     },
     TFM: {
         shortname: "TFM",
-        icon: "/img/universidad.png",
+        icon: "../img/universidad.png",
         title: "Master's Thesis (TFM)",
         description: [
             "This was my Master's thesis project. It involved implementing RTDesk (Real Time Discrete Simulation Kernel, a C++ library designed for real-time management of discrete events) in Unity, replacing Unity's C# methods with methods managed by UPV's RTDesk engine.",
@@ -168,7 +168,7 @@ const enProjects = {
     },
     Vuf: {
         shortname: "Vuforia",
-        icon: "/img/vuforia.jpg",
+        icon: "../img/vuforia.jpg",
         title: "Vuforia Game",
         description: [
             "This game was built for an augmented reality course using Unity and Vuforia.",
@@ -181,7 +181,7 @@ const enProjects = {
     },
     Jhon: {
         shortname: "Jhon",
-        icon: "/img/wizard.png",
+        icon: "../img/wizard.png",
         title: "Jhon's Magical Adventures",
         description: [
             "This game, built with a classmate, was the first video game we made during our degree.",
@@ -194,7 +194,7 @@ const enProjects = {
     },
     Pokedex: {
         shortname: "Pokedex",
-        icon: "/img/pokemon.png",
+        icon: "../img/pokemon.png",
         title: "Pokedex",
         description: [
             "This app was the final project for the Android applications course.",
@@ -211,7 +211,7 @@ const enProjects = {
     },
     Unreal: {
         shortname: "Unreal",
-        icon: "/img/unreal.png",
+        icon: "../img/unreal.png",
         title: "Unreal Game",
         description: [
             "This game, built with another classmate, was the final project for the AI course.",
@@ -224,7 +224,7 @@ const enProjects = {
     },
     WebGL: {
         shortname: "WebGL",
-        icon: "/img/majora.jpg",
+        icon: "../img/majora.jpg",
         title: "WebGL",
         description: [
             "This website was built by me for a 3D graphics development course.",
@@ -239,7 +239,7 @@ const enProjects = {
     },
     Android: {
         shortname: "Android",
-        icon: "/img/android.png",
+        icon: "../img/android.png",
         title: "Android AR",
         description: [
             "This app was the final project for the computer vision course.",
@@ -252,7 +252,7 @@ const enProjects = {
     },
     GJ: {
         shortname: "Penguin",
-        icon: "/img/penguin.png",
+        icon: "../img/penguin.png",
         title: "Penguin",
         description: [
             "This game was made for a Game Jam together with several people credited on the website.",
@@ -268,7 +268,7 @@ const enProjects = {
     },
     ME: {
         shortname: "About me",
-        icon: "/img/profile3.jpg",
+        icon: "../img/profile3.jpg",
         title: "About me",
         description: [
             "My name is Adrián Carboneras Mas. I'm a software developer with a degree in Video Game Design and Development and a Master's degree in Artificial Intelligence, Pattern Recognition and Digital Image Processing from UPV.",
@@ -277,7 +277,7 @@ const enProjects = {
             "If you'd like to get in touch, my email is adriacs23@gmail.com."
         ],
         photos: [
-            { label: "", first: true, type: "img", url: "/img/20250402_173658.jpg" }
+            { label: "", first: true, type: "img", url: "../img/20250402_173658.jpg" }
         ],
         links: [
             { label: "LinkedIn", url: "https://www.linkedin.com/in/adrián-carboneras-mas-b1bb36109" },
@@ -286,7 +286,7 @@ const enProjects = {
     },
     Attr: {
         shortname: "Attributions",
-        icon: "/img/universidad.png",
+        icon: "../img/universidad.png",
         title: "Attributions",
         description: [
             "Some of the icons on this website come from Flaticon, and the carousel design was made possible thanks to Bootstrap. Some icons come from Font Awesome. Here's the attribution for each of the Flaticon icons:"
@@ -305,7 +305,7 @@ const enProjects = {
     },
     Buscaminas: {
         shortname: "Minesweeper",
-        icon: "/img/game.png",
+        icon: "../img/game.png",
         title: "Minesweeper",
         description: [
             "Play classic Minesweeper right here."
@@ -319,7 +319,7 @@ const enProjects = {
     },
     Solitario: {
         shortname: "Solitaire",
-        icon: "/img/game.png",
+        icon: "../img/game.png",
         title: "Solitaire",
         description: [
             "Play classic Solitaire right here."
@@ -333,7 +333,7 @@ const enProjects = {
     },
     SpaceCadet: {
         shortname: "Space Cadet",
-        icon: "/img/game.png",
+        icon: "../img/game.png",
         title: "Space Cadet",
         description: [
             "Play classic Space Cadet pinball right here."
@@ -357,9 +357,9 @@ const enProjects = {
             "The source code is available on GitHub. I attempted to deploy it to a cloud provider for a live demo but found no free hosting option suitable for a mediasoup SFU."
         ],
         photos: [
-            { label: "Login screen with hexagonal design", first: true, type: "img", url: "/img/mediasoup1.png" },
-            { label: "Room creation", type: "img", url: "/img/mediasoup2.png" },
-            { label: "Video call with the text chat", type: "img", url: "/img/mediasoup3.png" }
+            { label: "Login screen with hexagonal design", first: true, type: "img", url: "../img/mediasoup1.png" },
+            { label: "Room creation", type: "img", url: "../img/mediasoup2.png" },
+            { label: "Video call with the text chat", type: "img", url: "../img/mediasoup3.png" }
         ],
         links: [
             { label: "View on GitHub", url: "https://github.com/drain111/Media-soup-angular-" }
@@ -369,7 +369,7 @@ const enProjects = {
 const esProjects = {
     CD: {
         shortname: "Clon Digital",
-        icon: "/img/CD.jpg",
+        icon: "../img/CD.jpg",
         title: "Clon Digital",
         description: [
             "Clon Digital es un SaaS que desarrollé durante mi etapa en dypsela. La plataforma permitía subir modelos 3D que se optimizaban automáticamente por debajo de 100k triángulos y texturas de 1K, para que pudieran visualizarse en dispositivos de gama baja y en realidad virtual. La plataforma funcionaba tanto en móvil (Android e iOS), VR y PCs",
@@ -378,9 +378,9 @@ const esProjects = {
             "Enlaces: el primer enlace es a la página principal de la plataforma y el segundo sala de ejemplo para probar la experiencia."
         ],
         photos: [
-            { label: "Clon Digital, página de usuario", first: true, type: "img", url: "/img/clon1.png" },
-            { label: "Antes de entrar en una sala", type: "img", url: "/img/clon2.png" },
-            { label: "Una sala de ejemplo", type: "img", url: "/img/clon3.png" }
+            { label: "Clon Digital, página de usuario", first: true, type: "img", url: "../img/clon1.png" },
+            { label: "Antes de entrar en una sala", type: "img", url: "../img/clon2.png" },
+            { label: "Una sala de ejemplo", type: "img", url: "../img/clon3.png" }
         ],
         links: [
             { label: "clondigital.com", url: "https://www.clondigital.com" },
@@ -389,7 +389,7 @@ const esProjects = {
     },
     AirT: {
         shortname: "AirT",
-        icon: "/img/Airt.jpg",
+        icon: "../img/Airt.jpg",
         title: "AirT",
         description: [
             "Este proyecto fue creado en 3 meses bajo una beca europea en la Universidad pública de Valencia. Consistía en un software para dar órdenes a un dron automático.",
@@ -404,7 +404,7 @@ const esProjects = {
     },
     BCE: {
         shortname: "Banco de España",
-        icon: "/img/banco.jpg",
+        icon: "../img/banco.jpg",
         title: "Banco de España",
         description: [
             "Este proyecto se desarrolló en un mes para el Banco de España.",
@@ -412,9 +412,9 @@ const esProjects = {
             "Este proyecto se realizó usando React.js."
         ],
         photos: [
-            { label: "La pantalla del principio donde aparecen las instrucciones", first: true, type: "img", url: "/img/bce1.png" },
-            { label: "Una de las vistas que contiene un objeto 3d", type: "img", url: "/img/bce2.png" },
-            { label: "Otra vista de ejemplo", type: "img", url: "/img/bce3.png" }
+            { label: "La pantalla del principio donde aparecen las instrucciones", first: true, type: "img", url: "../img/bce1.png" },
+            { label: "Una de las vistas que contiene un objeto 3d", type: "img", url: "../img/bce2.png" },
+            { label: "Otra vista de ejemplo", type: "img", url: "../img/bce3.png" }
         ],
         links: [
             { label: "Web del proyecto", url: "https://www.clondigital.com/internal/bce" }
@@ -422,7 +422,7 @@ const esProjects = {
     },
     Margon: {
         shortname: "Margon",
-        icon: "/img/margon.png",
+        icon: "../img/margon.png",
         title: "La doctora Margon y el Viaje del agua",
         description: [
             "En este proyecto de dypsela trabajé para arreglar la desincronización de audio en dispositivos de baja potencia, optimizaciones y hacer la app multilenguaje, en vez de tener varias apps para cada idioma.",
@@ -430,9 +430,9 @@ const esProjects = {
             "El código secreto para acceder es GLOBAL."
         ],
         photos: [
-            { label: "El menu inicial de la app", first: true, type: "img", url: "/img/margon1.jpg" },
-            { label: "Una vez escaneada la página, pulsa en el botón verde de play", type: "img", url: "/img/margon2.jpg" },
-            { label: "Ejemplo de escena", type: "img", url: "/img/margon3.jpg" }
+            { label: "El menu inicial de la app", first: true, type: "img", url: "../img/margon1.jpg" },
+            { label: "Una vez escaneada la página, pulsa en el botón verde de play", type: "img", url: "../img/margon2.jpg" },
+            { label: "Ejemplo de escena", type: "img", url: "../img/margon3.jpg" }
         ],
         links: [
             { label: "Link a la app", url: "https://www.dropbox.com/scl/fi/e2vf3rlhc8hrou16tyu0k/Doctora-Margon.apk?rlkey=o6hxd4tre1qnwmtjrgvj8rwma&st=3815ftj6&dl=0" },
@@ -441,7 +441,7 @@ const esProjects = {
     },
     PRL: {
         shortname: "PRL",
-        icon: "/img/PRL.png",
+        icon: "../img/PRL.png",
         title: "PRL",
         description: [
             "En este proyecto de dypsela trabajé programando una app de realidad virtual para teléfonos de Android usando Unity.",
@@ -452,13 +452,13 @@ const esProjects = {
             { label: "Primera escena, donde había que cortar una tubería de amianto, detrás del camión de limpieza de amianto", first: true, type: "img", url: "https://static.tumblr.com/upjk3mf/6VGqkym9c/foto2.png" },
             { label: "Segundo escenario, interior, donde había que cambiar una bomba de limpieza de tuberías.", type: "img", url: "https://static.tumblr.com/upjk3mf/V5Fqkym8q/foto6.png" },
             { label: "Segundo escenario, exterior", type: "img", url: "https://static.tumblr.com/upjk3mf/ol6qkym89/foto5.png" },
-            { label: "Port a Quest de la app, donde se ve la interfaz de registro de trabajadores", type: "img", url: "/img/PRL4.png" }
+            { label: "Port a Quest de la app, donde se ve la interfaz de registro de trabajadores", type: "img", url: "../img/PRL4.png" }
         ],
         links: []
     },
     ULL: {
         shortname: "UlldeBou",
-        icon: "/img/Ull.png",
+        icon: "../img/Ull.png",
         title: "Ull de Bou",
         description: [
             "Reusando el movimiento de la app de PRL se realizó una visita guiada con un modelado en 3D de la planta de tratamiento de agua de ULL de Bou.",
@@ -473,7 +473,7 @@ const esProjects = {
     },
     Hospital: {
         shortname: "Hospital",
-        icon: "/img/hospital.png",
+        icon: "../img/hospital.png",
         title: "Hospital",
         description: [
             "Una app hecha en godot para un hospital donde un modelo 3d sacado de Unreal Metahuman, que está atado a los mandos de las quest, se sobrepone sobre un dispositivo de entrenamiento para médicos que sirve para practicar la inserción de sondas por la boca."
@@ -485,7 +485,7 @@ const esProjects = {
     },
     Bomberos: {
         shortname: "Bomberos",
-        icon: "/img/firefighter.png",
+        icon: "../img/firefighter.png",
         title: "Bomberos",
         description: [
             "Esta fue una demo realizada en un par de días para un departamento de bomberos.",
@@ -499,7 +499,7 @@ const esProjects = {
     },
     TFG: {
         shortname: "TFG",
-        icon: "/img/tfg.png",
+        icon: "../img/tfg.png",
         title: "TFG",
         description: [
             "Mi trabajo de final de grado fue un videojuego realizado en Unity que usaba machine learning llamado Rufidio's Adventure.",
@@ -520,7 +520,7 @@ const esProjects = {
     },
     TFM: {
         shortname: "TFM",
-        icon: "/img/universidad.png",
+        icon: "../img/universidad.png",
         title: "TFM",
         description: [
             "Este fue mi proyecto de final de master. Consistía en implementar RTDesk(Real Time Discrete Simulation Kernel es una librería desarrollada en C++ diseñada para la gestión temporal de eventos discretos en tiempo real. ) en Unity reemplazando los métodos de Unity de C# por métodos manejados por el motor de la UPV RTDesk.",
@@ -536,7 +536,7 @@ const esProjects = {
     },
     Vuf: {
         shortname: "Vuforia",
-        icon: "/img/vuforia.jpg",
+        icon: "../img/vuforia.jpg",
         title: "Juego de Vuforia",
         description: [
             "Este juego desarrollado para una asignatura de realidad aumentada usa Unity y Vuforia.",
@@ -549,7 +549,7 @@ const esProjects = {
     },
     Jhon: {
         shortname: "Jhon",
-        icon: "/img/wizard.png",
+        icon: "../img/wizard.png",
         title: "Jhon's Magical Adventures",
         description: [
             "Este juego desarrollado junto a un compañero fue el primer videojuego que hicimos en la carrera.",
@@ -562,7 +562,7 @@ const esProjects = {
     },
     Pokedex: {
         shortname: "Pokedex",
-        icon: "/img/pokemon.png",
+        icon: "../img/pokemon.png",
         title: "Pokedex",
         description: [
             "Esta aplicación fue el proyecto final para la asignatura de aplicaciones de android.",
@@ -579,7 +579,7 @@ const esProjects = {
     },
     Unreal: {
         shortname: "Unreal",
-        icon: "/img/unreal.png",
+        icon: "../img/unreal.png",
         title: "Juego de Unreal",
         description: [
             "Este juego desarrollado junto a otro compañero, fue el proyecto final de la asignatura de IA.",
@@ -592,7 +592,7 @@ const esProjects = {
     },
     WebGL: {
         shortname: "WebGL",
-        icon: "/img/majora.jpg",
+        icon: "../img/majora.jpg",
         title: "WebGL",
         description: [
             "Esta Web fue desarrollada por mí para una asignatura de desarrollo de gráficos en 3D.",
@@ -607,7 +607,7 @@ const esProjects = {
     },
     Android: {
         shortname: "Android",
-        icon: "/img/android.png",
+        icon: "../img/android.png",
         title: "Android RA",
         description: [
             "Esta aplicación fue el proyecto final para la asignatura de visión por computador.",
@@ -620,7 +620,7 @@ const esProjects = {
     },
     GJ: {
         shortname: "Pengüin",
-        icon: "/img/penguin.png",
+        icon: "../img/penguin.png",
         title: "Pengüin",
         description: [
             "Este videojuego fue creado para una Game Jam junto a varias personas acreditadas en la web.",
@@ -636,7 +636,7 @@ const esProjects = {
     },
     ME: {
         shortname: "Yo",
-        icon: "/img/profile3.jpg",
+        icon: "../img/profile3.jpg",
         title: "Yo",
         description: [
             "Mi nombre es Adrián Carboneras Mas. Soy desarrollador de software con estudios de grado en Diseño y desarrollo de videojuegos y el Máster de Inteligencia Artificial, Reconocimiento de Formas e Imagen Digital en la UPV.",
@@ -645,7 +645,7 @@ const esProjects = {
             "Si deseas ponerte en contacto conmigo, mi correo es adriacs23@gmail.com."
         ],
         photos: [
-            { label: "", first: true, type: "img", url: "/img/20250402_173658.jpg" }
+            { label: "", first: true, type: "img", url: "../img/20250402_173658.jpg" }
         ],
         links: [
             { label: "LinkedIn", url: "https://www.linkedin.com/in/adrián-carboneras-mas-b1bb36109" },
@@ -654,7 +654,7 @@ const esProjects = {
     },
     Attr: {
         shortname: "Atribuciones",
-        icon: "/img/universidad.png",
+        icon: "../img/universidad.png",
         title: "Atribuciones",
         description: [
             "Algunos de los iconos de esta web provienen de Flaticon, y el diseño del carrousel fue gracias al uso de Bootstrap. Ciertos iconos provienen de Font Awesome. Aquí tienes la atribución de cada uno de los iconos de Flaticon:"
@@ -673,7 +673,7 @@ const esProjects = {
     },
     Buscaminas: {
         shortname: "Buscaminas",
-        icon: "/img/game.png",
+        icon: "../img/game.png",
         title: "Buscaminas",
         description: [
             "Juega al clásico Buscaminas directamente aquí dentro."
@@ -687,7 +687,7 @@ const esProjects = {
     },
     Solitario: {
         shortname: "Solitario",
-        icon: "/img/game.png",
+        icon: "../img/game.png",
         title: "Solitario",
         description: [
             "Juega al clásico Solitario directamente aquí dentro."
@@ -701,7 +701,7 @@ const esProjects = {
     },
     SpaceCadet: {
         shortname: "Space Cadet",
-        icon: "/img/game.png",
+        icon: "../img/game.png",
         title: "Space Cadet",
         description: [
             "Juega al clásico pinball Space Cadet directamente aquí dentro."
@@ -725,9 +725,9 @@ const esProjects = {
             "El código fuente está disponible en GitHub. Intenté desplegarlo en un proveedor de nube para una demo en vivo pero no encontré ninguna opción de alojamiento gratuito adecuada para un SFU de mediasoup."
         ],
         photos: [
-            { label: "Pantalla de login con diseño hexagonal", first: true, type: "img", url: "/img/mediasoup1.png" },
-            { label: "Interfaz de creación de sala", type: "img", url: "/img/mediasoup2.png" },
-            { label: "Una llamada con el chat a la derecha", type: "img", url: "/img/mediasoup3.png" }
+            { label: "Pantalla de login con diseño hexagonal", first: true, type: "img", url: "../img/mediasoup1.png" },
+            { label: "Interfaz de creación de sala", type: "img", url: "../img/mediasoup2.png" },
+            { label: "Una llamada con el chat a la derecha", type: "img", url: "../img/mediasoup3.png" }
         ],
         links: [
             { label: "Ver en GitHub", url: "https://github.com/drain111/Media-soup-angular-" }
